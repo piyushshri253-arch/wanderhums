@@ -930,7 +930,7 @@ const FAQS_DATA = [
   },
   {
     "q": "What is the booking process and advance payment?",
-    "a": "Booking is seamless! You only need to pay a nominal advance token (₹1,500 - ₹2,000 for weekend trips, ₹5,000 for winter expeditions like Spiti) to lock your seat. The balance amount can be paid 7 days before departure or at the time of boarding. We accept UPI, Net Banking, Credit Cards, and even Offer No-Cost EMI plans!"
+    "a": "Booking is seamless! You only need to pay a nominal advance token (₹1,500 - ₹2,000 for weekend trips, ₹5,000 for winter expeditions like Spiti) to lock your seat. The balance amount can be paid 7 days before departure or at the time of boarding. We accept UPI, Net Banking, and all major Debit/Credit Cards!"
   },
   {
     "q": "What kind of accommodations are provided?",

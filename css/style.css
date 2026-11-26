@@ -1772,6 +1772,7 @@ img {
 
 /* Social Proof Notification Toast */
 .social-proof-toast {
+  display: none !important;
   position: fixed;
   bottom: 30px;
   left: 30px;
@@ -2715,6 +2716,7 @@ img {
     font-size: 1.55rem;
   }
   .social-proof-toast {
+  display: none !important;
     bottom: 128px;
     left: 12px;
     right: 12px;

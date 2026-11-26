@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
   safeInit('initFaqAccordion', initFaqAccordion);
   safeInit('initModals', initModals);
   safeInit('initWishlist', initWishlist);
-  safeInit('initSocialProofToasts', initSocialProofToasts);
+  // safeInit('initSocialProofToasts', initSocialProofToasts); // Disabled popup
   safeInit('initReviewForm', initReviewForm);
 });
 
@@ -192,7 +192,6 @@ function renderTrips() {
                   <span class="price-original">₹${trip.originalPrice.toLocaleString('en-IN')}</span>
                 </div>
               </div>
-              <span class="emi-badge">EMI: ${trip.emiStarts}</span>
             </div>
 
             <div class="card-actions-grid">
@@ -593,36 +592,11 @@ const SOCIAL_NOTIFICATIONS = [
 let socialToastTimer = null;
 
 function initSocialProofToasts() {
-  let index = 0;
-  setInterval(() => {
-    const item = SOCIAL_NOTIFICATIONS[index % SOCIAL_NOTIFICATIONS.length];
-    showToast({
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
-      title: `${item.name} from ${item.city}`,
-      text: `<span class="toast-badge">${item.action}</span> for <strong>${item.trip}</strong> • <small>${item.mins}</small>`
-    });
-    index++;
-  }, 18000); // Trigger every 18 seconds
+  // Disabled as requested
 }
 
-function showToast({ avatar, title, text }) {
-  const toast = document.getElementById('social-toast');
-  if (!toast) return;
-
-  const avatarEl = document.getElementById('toast-avatar');
-  const titleEl = document.getElementById('toast-title');
-  const textEl = document.getElementById('toast-text');
-
-  if (avatarEl && avatar) avatarEl.src = avatar;
-  if (titleEl) titleEl.textContent = title;
-  if (textEl) textEl.innerHTML = text;
-
-  toast.classList.add('show');
-
-  clearTimeout(socialToastTimer);
-  socialToastTimer = setTimeout(() => {
-    toast.classList.remove('show');
-  }, 5000);
+function showToast() {
+  // Disabled as requested
 }
 
 /* ---------------------------------------------------------
